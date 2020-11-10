@@ -25,8 +25,8 @@ Allgemeine Informationen zum Umgang mit Nutzerdaten finden Sie in der Datenschut
 ## 4) Weitergabe von Daten an Dritte
 Ihre personenbezogenen Daten werden von uns grundsätzlich nur dann an Dritte weitergegeben, soweit dies zur Vertragserfüllung erforderlich ist. Darüber hinaus können Daten an Dritte übermittelt werden, soweit
 
-    Sie gemäß Artikel 6 Absatz 1 S. 1 lit. a DSGVO Ihre ausdrückliche Einwilligung dazu erteilt haben, sowie
-    für den Fall, dass für die Weitergabe nach Artikel 6 Absatz 1 S. 1 lit. c DSGVO eine gesetzliche Verpflichtung besteht.
+Sie gemäß Artikel 6 Absatz 1 S. 1 lit. a DSGVO Ihre ausdrückliche Einwilligung dazu erteilt haben, sowie
+für den Fall, dass für die Weitergabe nach Artikel 6 Absatz 1 S. 1 lit. c DSGVO eine gesetzliche Verpflichtung besteht.
 
 
 ## 5) Betroffenenrechte
