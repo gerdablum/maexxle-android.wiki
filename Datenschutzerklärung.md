@@ -10,8 +10,7 @@ Diese Datenschutzinformation gilt für die Datenverarbeitung im Rahmen der Nutzu
 
 Alina Jaud
 
-Augartenstr. 28
-76137 Karlsruhe
+Klosterweg 28 76131 Karlsruhe
 
 ## 2) Auswertung von Nutzungsdaten
 Anonymisierte Nutzungsdaten werden zum sicheren Betrieb und zur Weiterentwicklung der Maexxle App ausgewertet. Diese Daten lassen sich aber nicht mit Ihrer Identität in Verbindung bringen. Wir haben keine Möglichkeiten, diese Daten Ihrer Person zuzuordnen und führen diese Daten auch nicht mit anderen Datenquellen zusammen.
